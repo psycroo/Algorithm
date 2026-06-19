@@ -1,0 +1,46 @@
+apa, mengapa, bagaimana struktur dataset kita
+
+masalah, dan tujuan dari riset
+
+pengenalan fitur, ada berapa banyak fitur, heatmap fitu
+
+std statistic fitur
+
+naive bayes ngukur setiap fitur secara independent
+
+alasan melakukan tuning
+berapa kedalam tuning
+alasan hasil kedalaman tuning
+
+nilai cross validationnya berapa jelaskan alasannya
+
+
+
+true positive
+false positive
+true negative
+false negative
+
+confusion matrix
+
+
+jelaskan roc curvenya 
+
+penjelasan distribusi confidence
+
+dan kenapa selisihnya seperti itu
+
+
+kenapa metrik yang digunakan itu recall yang digunakan sebagai patokan keberhasilan model 
+
+kenpaa metrik pendukungnya f1-score dan roc
+
+jelaskan smua metriknya
+
+kenapa strong language jadi fitur importancenya, jelaskan alasannya
+
+kenapa decision tree kedalamannya 3, jelaskan alasannya
+
+
+
+kenapa model yang diambil itu yang final bukan yang sebelum sebelumny
